@@ -31,8 +31,16 @@
       "plano": "Sovereign Enterprise Local",
       "status": "ativo",
       "valido_ate": "2026-11-21"
+    },
+    "FT-CLIENT-85AC-F31F-6A89": {
+      "email": "ricardo@gmail.com",
+      "nome": "ricardo",
+      "cnpj": "00.000.000/0000-20",
+      "plano": "Sovereign Enterprise Local",
+      "status": "ativo",
+      "valido_ate": "2026-12-23"
     }
   },
   "revoked": [],
-  "updatedAt": "2026-11-14T11:45:35.328Z"
+  "updatedAt": "2026-11-23T10:50:01.150Z"
 }
