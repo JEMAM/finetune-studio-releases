@@ -39,8 +39,16 @@
       "plano": "Sovereign Enterprise Local",
       "status": "ativo",
       "valido_ate": "2026-12-23"
+    },
+    "FT-CLIENT-75DD-5D51-B4D9": {
+      "email": "robson@gmail.com",
+      "nome": "robson",
+      "cnpj": "00.000.000/0000-50",
+      "plano": "Sovereign Enterprise Local",
+      "status": "ativo",
+      "valido_ate": "2027-01-01"
     }
   },
   "revoked": [],
-  "updatedAt": "2026-11-23T10:50:01.150Z"
+  "updatedAt": "2026-12-02T15:16:34.178Z"
 }
